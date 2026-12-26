@@ -24,6 +24,16 @@ w = torch.ones(4096, dtype=torch.float16, device="cuda")
 y = rmsnorm(x, w)  # 初回: 探索してキャッシュ / 2回目以降: 最速カーネルを即実行
 ```
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: A library that swaps PyTorch operations for faster GPU kernels. v1.0.0 was released on GitHub on 2026-11-23; since then only dependency and docs updates.
+- Next: Set up PyPI publishing and re-run the v1.0.0 release (#21). Until then, pip installs the old 0.1.0.
+
+- 更新日: 2026-12-26
+- 段階: PyTorch の演算を速い GPU カーネルに置き換えるライブラリ。v1.0.0 を 2026-11-23 に GitHub で公開した。その後は依存更新と文書の修正だけ。
+- 次にやること: PyPI に v1.0.0 を出せるよう公開設定を登録し、公開をやり直す(#21)。それまで pip で入るのは 0.1.0。
+
 ## ベンチマーク
 
 ### forge vs PyTorch Eager
