@@ -34,6 +34,11 @@ y = rmsnorm(x, w)  # 初回: 探索してキャッシュ / 2回目以降: 最速
 - 段階: PyTorch の演算を速い GPU カーネルに置き換えるライブラリ。v1.0.0 を 2026-11-23 に GitHub で公開した。その後は依存更新と文書の修正だけ。
 - 次にやること: PyPI に v1.0.0 を出せるよう公開設定を登録し、公開をやり直す(#21)。それまで pip で入るのは 0.1.0。
 
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## ベンチマーク
 
 ### forge vs PyTorch Eager
